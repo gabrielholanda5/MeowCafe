@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <script src="https://unpkg.com/boxicons@2.1.4/dist/boxicons.js"></script>
+
+    
+    <link rel="stylesheet" href="index.css">
+    <title>MeowCafe</title>
+</head>
+<body>
+    <header class="relative flex justify-between items-center pr-10">
+        
+        <img src="assets/Image header mobile.png" alt="" class="absolute top-0 right-0 -z-10 md:hidden">
+        <img src="assets/header.png" alt="" class="hidden md:flex justify-between absolute right-0 -z-10 top-0">
+        <img src="assets/Logo.png" alt="Logo Meow Café">
+        <h1 class="text-[16px] font-bold md:text-[24px]">Meow Café</h1>
+        <nav class="hidden md:flex gap-3 text-[#3C0E0E] text-[20px] font-medium">
+            <a href="" class="hover:underline hover:decoration-[#3C0E0E] hover:decoration-4 hover:underline-offset-7">Início</a>
+            <a href="" class="hover:underline hover:decoration-[#3C0E0E] hover:decoration-4 hover:underline-offset-7">Produtos</a>
+            <a href="" class="hover:underline hover:decoration-[#3C0E0E] hover:decoration-4 hover:underline-offset-7">Sobre</a>
+        </nav>
+        <a href="" class="text-[15px] font-medium py-2 px-4 bg-[#431B1B] rounded-[39px] text-white">Delivery</a>
+        <button id="btnMenuHbg" onclick="menuHbg()" class="md:hidden">
+            ☰
+        </button>
+        <nav id="mobileMenu" class="hidden absolute top-full w-full bg-white shadow-md flex-col items-center gap-4 py-4 md:hidden text-[#3C0E0E] text-[18px] font-medium z-50">
+        <a href="#" class="hover:underline hover:decoration-[#3C0E0E] hover:decoration-4 hover:underline-offset-7">Início</a>
+        <a href="#" class="hover:underline hover:decoration-[#3C0E0E] hover:decoration-4 hover:underline-offset-7">Produtos</a>
+        <a href="#" class="hover:underline hover:decoration-[#3C0E0E] hover:decoration-4 hover:underline-offset-7">Sobre</a>
+    </nav>
+    </header>
+    <main>
+        <section class="flex items-center relative overflow-hidden min-h-[500px]">
+            <div class="text-[#3C0E0E] flex flex-col mt-12 pl-3 gap-3 md:ml-50">
+               <h3 class="text-[24px] font-bold ">Sabor inesquecível</h3>
+                <h2 class="text-[32px] font-bold md:text-[80px]">Meow <br> Café</h2>
+                <p class="text-[16px] font-medium md:hidden">Um lugar perfeito <br>para pais de pets e<br> amantes de café.<br> Nossa cafeteria tem<br> um espaço<br> confortável para<br> você e seu melhor<br> amigo. </p> 
+                <p class="hidden md:block text-[16px] font-medium">Um lugar perfeito para pais de pets e<br> amantes de café.Nossa cafeteria tem um <br> espaço confortável para você e seu melhor<br> amigo. </p> 
+            </div>
+            <!-- <img src="assets/Image header mobile.png" alt="" class="absolute right-0 bottom-0 h-full object-cover pointer-events-non "> -->
+        </section>
+        <section class="flex flex-col items-center gap-4">
+            <h2 class="font-bold text-[40px] text-[#3C0E0E]">Cafés</h2>
+            <span class="border-b border-[#3C0E0E] w-10 mt-[-10px]"></span>
+            <p class="font-medium text-[16px] text-[#3C0E0E] text-center">Conheça nossos cafés exclusivos <br> pensados e preparados por nossos <br> baristas renomados. </p>
+            <a href="" class="font-semibold text-[16px] text-[#3C0E0E]">Veja Todos ></a>
+            <div class="flex flex-col xl:flex-row gap-15">
+                <div class="bg-[#F6C7C5] flex flex-col items-center w-90 rounded-[48px]">
+                    <img src="assets/image 4.png" alt="" class="pt-10">
+                    <p class="font-semibold text-[20px] text-white">R$ 24,00</p>
+                    <h3 class="font-semibold text-[32px] text-white">Capuccino</h3>
+                    <p class="font-medium text-[14px] text-white text-center mb-8">Café expresso , leite vaporizado,<br> espuma e um toque de caramelo.</p>
+                    <a href="" class="font-semibold text-[16px] text-black py-3 px-22 bg-white rounded-3xl mb-6 ">Delivery</a>
+                </div>
+                <div class="bg-[#54151194] flex flex-col items-center w-90 rounded-[48px]">
+                    <img src="assets/image 7.png" alt="" class="pt-10">
+                    <p class="font-semibold text-[20px] text-white">R$ 16,00</p>
+                    <h3 class="font-semibold text-[32px] text-white">Café ao Leite</h3>
+                    <p class="font-medium text-[14px] text-white text-center mb-8">O clássico, amado pelos brasileiros,<br> com um toque de sofisticação!</p>
+                    <a href="" class="font-semibold text-[16px] text-black py-3 px-22 bg-white rounded-3xl mb-6 ">Delivery</a>
+                </div>
+                <div class="bg-[#541511F2] flex flex-col items-center w-90 rounded-[48px]">
+                    <img src="assets/image 8.png" alt="" class="pt-10">
+                    <p class="font-semibold text-[20px] text-white">R$ 12,00</p>
+                    <h3 class="font-semibold text-[32px] text-white">Café Preto</h3>
+                    <p class="font-medium text-[14px] text-white text-center mb-8">Grãos selecionados feitos no seu <br> método de preparo favorito.</p>
+                    <a href="" class="font-semibold text-[16px] text-black py-3 px-22 bg-white rounded-3xl mb-6 ">Delivery</a>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="flex flex-col justify-center items-center mt-12 md:flex-row">
+                <div class="flex flex-col justify-center items-center gap-4">
+                    <p class="hidden md:block ml-[-310px] text-[20px] text-[#F9C4C4] font-semibold bg-zinc-200 rounded-[47px] px-4 py-2">R$ 12,00</p>
+                    <h2 class="text-[36px] font-semibold text-[#3C0E0E] md:text-[80px] font-bold ">Croissants</h2>
+                    <span class="hidden md:border-b border-[#3C0E0E]"></span>
+                    <h3 class="hidden md:flex text-[30px] font-medium text-[#3C0E0E] ml-[-80px]">Conheça nossa receita</h3>
+                    <span class="border-b border-[#3C0E0E] w-10 md:hidden"></span>
+                    <p class="text-[16px] font-medium text-[#3C0E0E] text-center md:ml-[-130px] text-left">A nossa receita de Croissant vai te <br> surpreender. Croissants clássicos ou <br> recheados!</p>
+                    <a href="" class="text-[16px] font-semibold text-[#3C0E0E] text-center mb-[-20px] md:hidden">Veja Todos ></a>
+                    <a href="" class="hidden md:block text-[16px] font-semibold text-[#3C0E0E] ml-[-260px]">Todos os croissants ></a>
+                </div>
+                <div>
+                    <img src="assets/Image (1).png" alt="">
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="flex justify-center mt-3 lg:hidden">
+                <div class="flex flex-col items-center justify-center bg-gradient-to-b from-[#F3C7C4F2] to-[#541511F2] rounded-[48px] w-[500px] h-[369px]">
+                    <h2 class="text-[36px] font-bold text-white text-center mt-10 mb-5">Levamos até <br> você!</h2>
+                    <p class="text-[16px] font-medium text-white text-center mb-5">Estamos nos principais <br> aplicativos de Delivery!</p>
+                    <a href="" class="text-[16px] font-semibold bg-white rounded-[25px] py-2 px-2 mb-10 h-[48px] w-[281px] text-center">Delivery</a>
+                </div>
+            </div>
+            <div class="hidden lg:flex justify-between bg-gradient-to-b from-[#F3C7C4F2] to-[#541511F2] rounded-[48px] mx-10 mt-20">
+                <img src="assets/Image (2).png" alt="" class="mt-[-50px]">
+                <div class="lg:flex flex-col items-end justify-evenly">
+                    <h2 class="text-[38px] font-bold text-white mt-[75px] mr-5">Levamos até você!</h2>
+                    <p class="text-[16px] font-medium text-white text-left mr-5">Estamos nos principais aplicativos de Delivery!</p>
+                    <a href="" class="bg-white rounded-[25px] px-8 py-4 text-center mr-5">Delivery</a>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="mx-6 lg:flex items-center gap-10 ">
+                <div class="mt-15 w-auto h-auto lg:flex flex-col w-1/2">
+                    <h6 class="font-medium text-[20px] text-[#4D1D1D]">Sobre nós</h6>
+                    <h2 class="font-bold text-[32px] text-[#4D1D1D] w-screen lg:w-auto">Nós oferecemos uma experiência inesquecível para amantes de café e  pais de pet!</h2>
+                </div>
+                <div class="lg:flex w-auto h-auto flex-col w-1/2 pt-15">
+                    <p class="font-bold text-[16px] text-[#4D1D1D] mt-[-30px]">O melhor lugar para apreciar o seu café</p>
+                    <p class="font-medium text-[16px] text-[#4D1D1D] mt-4">No Meow Cafe, priorizamos a criação de um espaço onde tanto os seres humanos quanto seus animais de estimação possam relaxar e desfrutar.</p>
+                    <p class="font-medium text-[16px] text-[#4D1D1D] mt-6">Nosso design interior é inspirado na harmonia e conforto, com sofás aconchegantes, iluminação suave e uma decoração que remete à natureza e à alegria que os animais trazem para nossas vidas.</p>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="md:hidden">
+                <div class="flex flex-col items-start w-auto h-120 pl-11 pr-8 pt-12 bg-gradient-to-b from-[#541511A8] to-[#F3C7C4] rounded-t-[48px] mx-8 mt-10">
+                    <h2 class="text-[64px] font-bold text-white">Meow <br> Enjoy</h2>
+                    <span class="border-t border-white w-8 mb-[-5px]"></span>
+                    <p class="text-white mt-5 w-screen">Todos os sábados e domingos</p>
+                    <p class="text-white mt-5">Venha tomar o seu brunch com a gente!</p>
+                    <div class="flex justify-end items-center pb-20">
+                        <p class="text-[16px] font-semibold text-[#3C0E0E]">Faça uma reserva ></p>
+                        <img src="assets/Image (3).png" alt="" class="relative left-10">
+                    </div>
+                </div>
+                <div class="flex flex-col justify-start h-120 w-auto text-white bg-gradient-to-bl from-[#8F423D] to-[#FFFFFF] rounded-b-[48px] mx-8 mt-10 mt-[-5px] gap-4">
+                    <h2 class="text-[36px] font-bold pt-8 text-center underline decoration-1 underline-offset-20">Onde estamos</h2>
+                    <p class="text-[16px] font-medium px-10 pt-10">Você pode nos encontrar no endereço:</p>
+                    <div class="flex px-10 pt-10 gap-4">
+                        <box-icon name='map'></box-icon>
+                        <p class="text-[16px] font-medium ">Rua do Miado 234, Gatolândia</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hidden md:flex justify-center relative mt-30 h-110 w-full">
+                <div class="flex flex-col justify-start bg-gradient-to-b from-[#541511A8] to-[#F3C7C4] rounded-l-[48px] w-1/2 pl-10">
+                    <h2 class="text-[80px] font-bold text-white">Meow <br> Enjoy</h2>
+                    <span class="border-t border-white w-8 mb-[-5px]"></span>
+                    <p class="text-white mt-5">Todos os sábados e domingos</p>
+                    <p class="text-white mt-5">Venha tomar o seu brunch com a gente!</p>
+                    <p class="text-[16px] font-semibold text-[#3C0E0E]">Faça uma reserva ></p>
+                </div>
+                <img src="assets/Image (4).png" alt="" class="absolute -top-20">
+                <div class="flex flex-col bg-gradient-to-bl from-[#8F423D] to-[#FFFFFF] rounded-r-[48px] w-1/4 text-white">
+                    <h2 class="text-[36px] font-bold pt-8 text-center underline decoration-1 underline-offset-20">Onde estamos</h2>
+                    <p class="text-[16px] font-medium px-10 pt-10">Você pode nos encontrar no endereço:</p>
+                    <div class="flex px-10 pt-10 gap-4">
+                        <box-icon name='map'></box-icon>
+                        <p class="text-[16px] font-medium ">Rua do Miado 234, Gatolândia</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <div class="flex flex-col gap-4 items-start text-4 mt-18 mx-10 sm:flex-row justify-between mx-50">
+                <div class="flex flex-col gap-2">
+                    <h6 class="text-[#282828] text-5 font-medium">Informações</h6>
+                    <p class="text-[#3C0E0EAD] text-4 font-medium">Todos os direitos reservados Meow Cafe Ltda.</p>
+                    <p class="text-[#3C0E0EAD] text-4 font-medium">Um lugar perfeito para pais de pets e amantes de café!</p>
+                    <div class="flex ">
+                        <a href=""><box-icon type='logo' name='instagram'></box-icon></a>
+                        <a href=""><box-icon name='facebook' type='logo' ></box-icon></a>
+                        <a href=""><box-icon name='whatsapp' type='logo' ></box-icon></a>
+                    </div>
+                </div>
+                <div class="flex flex-col">
+                    <h6 class="text-[#282828] text-5 font-medium mb-2">Links Úteis</h6>
+                    <a href="" class="text-[#3C0E0EAD] text-4 font-medium">Início</a>
+                    <a href="" class="text-[#3C0E0EAD] text-4 font-medium">Sobre</a>
+                    <a href="" class="text-[#3C0E0EAD] text-4 font-medium">Produtos</a>
+                    <a href="" class="text-[#3C0E0EAD] text-4 font-medium">Delivery</a>
+                    <a href="" class="text-[#3C0E0EAD] text-4 font-medium">Login</a>
+                    
+                </div>
+                <div >
+                    <h6 class="text-[#282828] text-5 font-medium mb-2">Institucional</h6>
+                    <p class="text-[#3C0E0EAD] text-4 font-medium">CNPJ: XX. XXX. XXX/0001-XX</p>
+                    <p class="text-[#3C0E0EAD] text-4 font-medium">Endereço: Lorem ipsum, 64</p>
+                    <p class="text-[#3C0E0EAD] text-4 font-medium">Política de Privacidade</p>
+                    <p class="text-[#3C0E0EAD] text-4 font-medium">Dúvidas Frequentes</p>
+                    <p class="text-[#3C0E0EAD] text-4 font-medium">Ajuda</p>
+                    <p class="text-[#3C0E0EAD] text-4 font-medium">Acessibilidade</p>
+
+                </div>
+            </div>
+        </footer>
+    </main>
+    <script src="index.js"></script>
+</body>
+</html>
